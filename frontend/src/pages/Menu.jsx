@@ -72,37 +72,37 @@ const Menu = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       
       {/* Header Banner */}
-      <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#171926] via-[#1f2233] to-[#171926] border border-gray-800 p-8 sm:p-12 text-center">
+      <div className="relative rounded-3xl overflow-hidden bg-white border border-black/10 p-8 sm:p-12 text-center shadow-xs">
         <div className="max-w-2xl mx-auto space-y-3">
-          <span className="text-amber-400 text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-1.5">
+          <span className="text-[#6D7D5A] text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-1.5">
             <UtensilsCrossed className="w-4 h-4" /> Freshly Prepared For You
           </span>
-          <h1 className="font-['Cinzel'] text-3xl sm:text-5xl font-bold text-white">
+          <h1 className="font-['Cinzel'] text-3xl sm:text-5xl font-bold text-[#000000]">
             Royal Culinary Menu
           </h1>
-          <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#202020] text-sm sm:text-base leading-relaxed">
             Discover our rich repertoire of Mughlai Biryani, sizzling steaks, artisan gourmet burgers, tandoori skewers, and handcrafted desserts.
           </p>
         </div>
       </div>
 
       {/* Search & Filter Bar */}
-      <div className="flex flex-col md:flex-row items-center justify-between gap-4 bg-[#12141c] p-4 rounded-2xl border border-gray-800">
+      <div className="flex flex-col md:flex-row items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-black/10">
         
         {/* Search Input */}
         <div className="relative w-full md:w-96">
-          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#666666]" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search dishes, burgers, biryani..."
-            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 focus:border-amber-400 text-sm text-white placeholder-gray-400 focus:outline-hidden"
+            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 focus:border-[#202020] text-sm text-[#000000] placeholder-[#666666] focus:outline-hidden"
           />
           {searchQuery && (
             <button
               onClick={() => setSearchQuery('')}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-gray-400 hover:text-white"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#666666] hover:text-black"
             >
               Clear
             </button>
@@ -115,11 +115,11 @@ const Menu = () => {
             onClick={() => setOnlySpecial(!onlySpecial)}
             className={`px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors shrink-0 ${
               onlySpecial
-                ? 'bg-amber-400 text-black shadow-md'
-                : 'bg-[#1b1d28] text-gray-300 hover:text-white border border-gray-700'
+                ? 'bg-[#202020] text-white shadow-md'
+                : 'bg-[#F4ECE5] text-[#202020] hover:text-black border border-black/15'
             }`}
           >
-            <Sparkles className="w-3.5 h-3.5 text-amber-500" /> Chef's Special
+            <Sparkles className="w-3.5 h-3.5 text-[#202020]" /> Chef's Special
           </button>
 
           <button
@@ -127,7 +127,7 @@ const Menu = () => {
             className={`px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors shrink-0 ${
               onlySpicy
                 ? 'bg-red-500 text-white shadow-md'
-                : 'bg-[#1b1d28] text-gray-300 hover:text-white border border-gray-700'
+                : 'bg-[#F4ECE5] text-[#202020] hover:text-black border border-black/15'
             }`}
           >
             <Flame className="w-3.5 h-3.5 text-red-500" /> Spicy Items
@@ -142,8 +142,8 @@ const Menu = () => {
           onClick={() => handleCategoryChange('all')}
           className={`px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shrink-0 ${
             categoryParam === 'all'
-              ? 'bg-gradient-to-r from-amber-400 to-yellow-400 text-black shadow-lg shadow-amber-500/20'
-              : 'bg-[#141620] text-gray-300 hover:text-white hover:bg-[#1f2231] border border-gray-800'
+              ? 'bg-[#202020] text-white shadow-lg shadow-black/10'
+              : 'bg-white text-[#202020] hover:text-black hover:bg-[#EDE4DC] border border-black/10'
           }`}
         >
           All Items
@@ -155,8 +155,8 @@ const Menu = () => {
             onClick={() => handleCategoryChange(cat.slug)}
             className={`px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shrink-0 ${
               categoryParam === cat.slug
-                ? 'bg-gradient-to-r from-amber-400 to-yellow-400 text-black shadow-lg shadow-amber-500/20'
-                : 'bg-[#141620] text-gray-300 hover:text-white hover:bg-[#1f2231] border border-gray-800'
+                ? 'bg-[#202020] text-white shadow-lg shadow-black/10'
+                : 'bg-white text-[#202020] hover:text-black hover:bg-[#EDE4DC] border border-black/10'
             }`}
           >
             {cat.name}
@@ -166,15 +166,15 @@ const Menu = () => {
 
       {/* Products Grid */}
       {loading ? (
-        <div className="py-20 flex flex-col items-center justify-center gap-4 text-gray-400">
-          <div className="w-10 h-10 border-4 border-amber-400 border-t-transparent rounded-full animate-spin" />
+        <div className="py-20 flex flex-col items-center justify-center gap-4 text-[#666666]">
+          <div className="w-10 h-10 border-4 border-[#202020] border-t-transparent rounded-full animate-spin" />
           <p className="text-sm">Loading gourmet selections...</p>
         </div>
       ) : filteredFoods.length === 0 ? (
-        <div className="py-20 text-center bg-[#13151f] rounded-3xl border border-gray-800 p-8 space-y-4">
+        <div className="py-20 text-center bg-white rounded-3xl border border-black/10 p-8 space-y-4">
           <UtensilsCrossed className="w-12 h-12 text-gray-600 mx-auto" />
-          <h3 className="text-xl font-bold text-white">No dishes match your criteria</h3>
-          <p className="text-gray-400 text-sm max-w-md mx-auto">
+          <h3 className="text-xl font-bold text-[#000000]">No dishes match your criteria</h3>
+          <p className="text-[#666666] text-sm max-w-md mx-auto">
             Try clearing your search query or selecting a different category.
           </p>
           <button
@@ -184,7 +184,7 @@ const Menu = () => {
               setOnlySpecial(false);
               setOnlySpicy(false);
             }}
-            className="px-5 py-2 rounded-xl bg-amber-400 text-black font-semibold text-sm hover:brightness-110"
+            className="px-5 py-2 rounded-xl bg-[#202020] text-white font-semibold text-sm hover:brightness-110"
           >
             Reset Filters
           </button>

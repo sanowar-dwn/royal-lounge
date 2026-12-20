@@ -7,7 +7,6 @@ import {
   Mail,
   Clock,
   MessageCircle,
-  ExternalLink,
   ShieldCheck
 } from 'lucide-react';
 
@@ -25,21 +24,21 @@ const InstagramIcon = () => (
 
 const Footer = () => {
   return (
-    <footer className="bg-[#08090d] border-t border-gray-900 text-gray-400 pt-16 pb-12">
+    <footer className="bg-[#202020] border-t border-white/10 text-[#E1E1E1] pt-16 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           
           {/* Brand & Bio */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-amber-600 to-yellow-300 flex items-center justify-center text-black">
+              <div className="w-10 h-10 rounded-full bg-[#F4ECE5] flex items-center justify-center text-[#202020]">
                 <UtensilsCrossed className="w-5 h-5" />
               </div>
               <span className="font-['Cinzel'] tracking-widest text-lg font-bold text-white">
                 ROYAL LOUNGE
               </span>
             </div>
-            <p className="text-sm leading-relaxed text-gray-400">
+            <p className="text-sm leading-relaxed text-[#E1E1E1]">
               Noakhali’s premier culinary sanctuary where regal hospitality meets rich heritage flavors. Authentic Dum Kacchi, sizzling steaks, artisan burgers, and handcrafted mocktails.
             </p>
             <div className="flex items-center gap-3 pt-2">
@@ -47,7 +46,7 @@ const Footer = () => {
                 href="https://facebook.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-lg bg-[#14161f] hover:bg-amber-400 hover:text-black flex items-center justify-center transition-all"
+                className="w-9 h-9 rounded-lg bg-[#2A2A2A] text-white hover:bg-[#F4ECE5] hover:text-[#202020] flex items-center justify-center transition-all"
                 title="Facebook"
               >
                 <FacebookIcon />
@@ -56,7 +55,7 @@ const Footer = () => {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-lg bg-[#14161f] hover:bg-amber-400 hover:text-black flex items-center justify-center transition-all"
+                className="w-9 h-9 rounded-lg bg-[#2A2A2A] text-white hover:bg-[#F4ECE5] hover:text-[#202020] flex items-center justify-center transition-all"
                 title="Instagram"
               >
                 <InstagramIcon />
@@ -65,7 +64,7 @@ const Footer = () => {
                 href="https://wa.me/8801812345678"
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-lg bg-[#14161f] hover:bg-amber-400 hover:text-black flex items-center justify-center transition-all"
+                className="w-9 h-9 rounded-lg bg-[#2A2A2A] text-white hover:bg-[#F4ECE5] hover:text-[#202020] flex items-center justify-center transition-all"
                 title="WhatsApp Direct"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -78,24 +77,36 @@ const Footer = () => {
             <h4 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">
               Quick Links
             </h4>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-2.5 text-sm text-[#E1E1E1]">
               <li>
-                <Link to="/menu" className="hover:text-amber-400 transition-colors">Our Full Menu</Link>
+                <Link to="/menu" className="hover:text-white transition-colors">Our Full Menu</Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-amber-400 transition-colors">Story & Atmosphere</Link>
+                <Link to="/our-story" className="hover:text-white transition-colors">Our Story</Link>
               </li>
               <li>
-                <Link to="/order-track" className="hover:text-amber-400 transition-colors">Live Order Tracker</Link>
+                <Link to="/catering" className="hover:text-white transition-colors">Catering & Events</Link>
               </li>
               <li>
-                <Link to="/cart" className="hover:text-amber-400 transition-colors">Shopping Cart</Link>
+                <Link to="/collaborations-events" className="hover:text-white transition-colors">Collaborations & Events</Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-amber-400 transition-colors">Reservations & Location</Link>
+                <Link to="/awards-media" className="hover:text-white transition-colors">Awards & Media</Link>
               </li>
               <li>
-                <Link to="/admin" className="text-gray-500 hover:text-amber-300 transition-colors flex items-center gap-1.5">
+                <Link to="/about" className="hover:text-white transition-colors">Story & Atmosphere</Link>
+              </li>
+              <li>
+                <Link to="/order-track" className="hover:text-white transition-colors">Live Order Tracker</Link>
+              </li>
+              <li>
+                <Link to="/cart" className="hover:text-white transition-colors">Shopping Cart</Link>
+              </li>
+              <li>
+                <Link to="/contact" className="hover:text-white transition-colors">Reservations & Location</Link>
+              </li>
+              <li>
+                <Link to="/admin" className="text-[#AAAAAA] hover:text-white transition-colors flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5" /> Staff Portal
                 </Link>
               </li>
@@ -105,17 +116,17 @@ const Footer = () => {
           {/* Opening Hours */}
           <div>
             <h4 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider flex items-center gap-2">
-              <Clock className="w-4 h-4 text-amber-400" /> Opening Hours
+              <Clock className="w-4 h-4 text-[#AD6D4C]" /> Opening Hours
             </h4>
             <div className="space-y-3 text-sm">
               <div>
-                <p className="text-gray-200 font-medium">Saturday – Friday</p>
-                <p className="text-amber-400 font-semibold">11:00 AM – 11:30 PM</p>
-                <p className="text-xs text-gray-500 mt-1">Dine-in, Takeaway & Delivery</p>
+                <p className="text-white font-medium">Saturday – Friday</p>
+                <p className="text-[#E1E1E1] font-semibold">11:00 AM – 11:30 PM</p>
+                <p className="text-xs text-[#AAAAAA] mt-1">Dine-in, Takeaway & Delivery</p>
               </div>
-              <div className="pt-2 border-t border-gray-800">
-                <p className="text-xs text-gray-400">
-                  <span className="text-amber-400 font-bold">Fast Delivery:</span> Maijdee, Sonapur, Hospital Road, Housing Estate & Chaumuhani.
+              <div className="pt-2 border-t border-white/10">
+                <p className="text-xs text-[#E1E1E1]">
+                  <span className="text-[#AD6D4C] font-bold">Fast Delivery:</span> Maijdee, Sonapur, Hospital Road, Housing Estate & Chaumuhani.
                 </p>
               </div>
             </div>
@@ -126,18 +137,18 @@ const Footer = () => {
             <h4 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">
               Contact & Location
             </h4>
-            <div className="space-y-3 text-sm">
+            <div className="space-y-3 text-sm text-[#E1E1E1]">
               <div className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-amber-400 shrink-0 mt-1" />
+                <MapPin className="w-4 h-4 text-[#AD6D4C] shrink-0 mt-1" />
                 <span>Hospital Road, Maijdee Court, Noakhali - 3800, Bangladesh</span>
               </div>
               <div className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-amber-400 shrink-0" />
-                <a href="tel:+8801812345678" className="hover:text-amber-400">+880 1812-345678</a>
+                <Phone className="w-4 h-4 text-[#AD6D4C] shrink-0" />
+                <a href="tel:+8801812345678" className="hover:text-white">+880 1812-345678</a>
               </div>
               <div className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-amber-400 shrink-0" />
-                <a href="mailto:contact@royalloungebd.com" className="hover:text-amber-400">contact@royalloungebd.com</a>
+                <Mail className="w-4 h-4 text-[#AD6D4C] shrink-0" />
+                <a href="mailto:contact@royalloungebd.com" className="hover:text-white">contact@royalloungebd.com</a>
               </div>
             </div>
           </div>
@@ -145,8 +156,8 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-gray-900 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
-          <p>© {new Date().getFullYear()} Royal Lounge Restaurant. All rights reserved.</p>
+        <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-[#AAAAAA] gap-4">
+          <p className="text-white">© {new Date().getFullYear()} Royal Lounge Restaurant. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <span>Payment by Cash on Delivery & SSLCOMMERZ</span>
             <span>•</span>

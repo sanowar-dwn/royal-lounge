@@ -187,9 +187,9 @@ const Checkout = () => {
   if (cart.length === 0) {
     return (
       <div className="max-w-xl mx-auto px-4 py-20 text-center">
-        <div className="bg-[#141620] border border-gray-800 rounded-3xl p-10 space-y-4">
-          <p className="text-gray-300">Your cart is currently empty.</p>
-          <Link to="/menu" className="inline-block px-6 py-2.5 rounded-xl bg-amber-400 text-black font-bold text-sm">
+        <div className="bg-white border border-black/10 rounded-3xl p-10 space-y-4">
+          <p className="text-[#202020]">Your cart is currently empty.</p>
+          <Link to="/menu" className="inline-block px-6 py-2.5 rounded-xl bg-[#202020] text-white font-bold text-sm">
             Go to Menu
           </Link>
         </div>
@@ -202,10 +202,10 @@ const Checkout = () => {
       
       {/* Title */}
       <div>
-        <h1 className="font-['Cinzel'] text-3xl sm:text-4xl font-bold text-white">
+        <h1 className="font-['Cinzel'] text-3xl sm:text-4xl font-bold text-[#000000]">
           Complete Your Order
         </h1>
-        <p className="text-gray-400 text-sm mt-1">
+        <p className="text-[#666666] text-sm mt-1">
           {user ? `Logged in as ${user.email}` : 'Guest Checkout • No registration required'}
         </p>
       </div>
@@ -224,9 +224,9 @@ const Checkout = () => {
           <div className="lg:col-span-2 space-y-8">
             
             {/* Step 1: Delivery Mode */}
-            <div className="bg-[#141620] border border-gray-800 rounded-2xl p-6 space-y-4">
-              <h2 className="text-lg font-bold text-white flex items-center gap-2">
-                <Truck className="w-5 h-5 text-amber-400" /> 1. Select Order Type
+            <div className="bg-white border border-black/10 rounded-2xl p-6 space-y-4">
+              <h2 className="text-lg font-bold text-[#000000] flex items-center gap-2">
+                <Truck className="w-5 h-5 text-[#6D7D5A]" /> 1. Select Order Type
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -234,15 +234,15 @@ const Checkout = () => {
                   onClick={() => setDeliveryType('delivery')}
                   className={`p-4 rounded-xl border cursor-pointer transition-all ${
                     deliveryType === 'delivery'
-                      ? 'bg-amber-500/10 border-amber-400 text-white shadow-md'
-                      : 'bg-[#1b1d28] border-gray-700 text-gray-300 hover:border-gray-500'
+                      ? 'bg-[#6D7D5A]/10 border-[#202020] text-[#000000] shadow-md'
+                      : 'bg-[#F4ECE5] border-black/15 text-[#202020] hover:border-gray-500'
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-bold text-sm">Home Delivery</span>
-                    <Truck className="w-4 h-4 text-amber-400" />
+                    <Truck className="w-4 h-4 text-[#6D7D5A]" />
                   </div>
-                  <p className="text-xs text-gray-400 mt-1">
+                  <p className="text-xs text-[#666666] mt-1">
                     Delivered hot & fresh to your address in Noakhali.
                   </p>
                 </div>
@@ -251,15 +251,15 @@ const Checkout = () => {
                   onClick={() => setDeliveryType('pickup')}
                   className={`p-4 rounded-xl border cursor-pointer transition-all ${
                     deliveryType === 'pickup'
-                      ? 'bg-amber-500/10 border-amber-400 text-white shadow-md'
-                      : 'bg-[#1b1d28] border-gray-700 text-gray-300 hover:border-gray-500'
+                      ? 'bg-[#6D7D5A]/10 border-[#202020] text-[#000000] shadow-md'
+                      : 'bg-[#F4ECE5] border-black/15 text-[#202020] hover:border-gray-500'
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-bold text-sm">Restaurant Pickup (Free)</span>
-                    <span className="text-emerald-400 text-xs font-bold">৳0 FEE</span>
+                    <span className="text-[#4A563C] text-xs font-bold">৳0 FEE</span>
                   </div>
-                  <p className="text-xs text-gray-400 mt-1">
+                  <p className="text-xs text-[#666666] mt-1">
                     Pick up from Hospital Road, Maijdee Court.
                   </p>
                 </div>
@@ -267,65 +267,65 @@ const Checkout = () => {
             </div>
 
             {/* Step 2: Customer Contact Details */}
-            <div className="bg-[#141620] border border-gray-800 rounded-2xl p-6 space-y-4">
+            <div className="bg-white border border-black/10 rounded-2xl p-6 space-y-4">
               <div className="flex items-center justify-between">
-                <h2 className="text-lg font-bold text-white flex items-center gap-2">
-                  <User className="w-5 h-5 text-amber-400" /> 2. Customer Contact
+                <h2 className="text-lg font-bold text-[#000000] flex items-center gap-2">
+                  <User className="w-5 h-5 text-[#6D7D5A]" /> 2. Customer Contact
                 </h2>
                 {!user && (
-                  <span className="text-xs text-gray-400">
-                    Have an account? <Link to="/login" className="text-amber-400 font-semibold hover:underline">Log in</Link>
+                  <span className="text-xs text-[#666666]">
+                    Have an account? <Link to="/login" className="text-[#6D7D5A] font-semibold hover:underline">Log in</Link>
                   </span>
                 )}
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold text-gray-300 mb-1.5">
-                    Full Name <span className="text-amber-400">*</span>
+                  <label className="block text-xs font-semibold text-[#202020] mb-1.5">
+                    Full Name <span className="text-[#6D7D5A]">*</span>
                   </label>
                   <div className="relative">
-                    <User className="w-4 h-4 text-gray-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                    <User className="w-4 h-4 text-[#666666] absolute left-3.5 top-1/2 -translate-y-1/2" />
                     <input
                       type="text"
                       required
                       value={customerName}
                       onChange={(e) => setCustomerName(e.target.value)}
                       placeholder="e.g. Tanjil Ahmed"
-                      className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white focus:border-amber-400 focus:outline-hidden"
+                      className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] focus:border-[#202020] focus:outline-hidden"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-gray-300 mb-1.5">
-                    Phone Number <span className="text-amber-400">*</span>
+                  <label className="block text-xs font-semibold text-[#202020] mb-1.5">
+                    Phone Number <span className="text-[#6D7D5A]">*</span>
                   </label>
                   <div className="relative">
-                    <Phone className="w-4 h-4 text-gray-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                    <Phone className="w-4 h-4 text-[#666666] absolute left-3.5 top-1/2 -translate-y-1/2" />
                     <input
                       type="tel"
                       required
                       value={customerPhone}
                       onChange={(e) => setCustomerPhone(e.target.value)}
                       placeholder="e.g. 01812345678"
-                      className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white focus:border-amber-400 focus:outline-hidden"
+                      className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] focus:border-[#202020] focus:outline-hidden"
                     />
                   </div>
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label className="block text-xs font-semibold text-gray-300 mb-1.5">
+                  <label className="block text-xs font-semibold text-[#202020] mb-1.5">
                     Email Address (Optional)
                   </label>
                   <div className="relative">
-                    <Mail className="w-4 h-4 text-gray-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                    <Mail className="w-4 h-4 text-[#666666] absolute left-3.5 top-1/2 -translate-y-1/2" />
                     <input
                       type="email"
                       value={customerEmail}
                       onChange={(e) => setCustomerEmail(e.target.value)}
                       placeholder="For order confirmations & invoice receipt"
-                      className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white focus:border-amber-400 focus:outline-hidden"
+                      className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] focus:border-[#202020] focus:outline-hidden"
                     />
                   </div>
                 </div>
@@ -334,21 +334,21 @@ const Checkout = () => {
 
             {/* Step 3: Delivery Address & Scheduling (Only if deliveryType === 'delivery') */}
             {deliveryType === 'delivery' && (
-              <div className="bg-[#141620] border border-gray-800 rounded-2xl p-6 space-y-4">
-                <h2 className="text-lg font-bold text-white flex items-center gap-2">
-                  <MapPin className="w-5 h-5 text-amber-400" /> 3. Delivery Address & Scheduling
+              <div className="bg-white border border-black/10 rounded-2xl p-6 space-y-4">
+                <h2 className="text-lg font-bold text-[#000000] flex items-center gap-2">
+                  <MapPin className="w-5 h-5 text-[#6D7D5A]" /> 3. Delivery Address & Scheduling
                 </h2>
 
                 {/* Saved Address Selector for Logged in Users */}
                 {user && savedAddresses.length > 0 && (
                   <div className="mb-4">
-                    <label className="block text-xs font-semibold text-gray-400 mb-1.5">
+                    <label className="block text-xs font-semibold text-[#666666] mb-1.5">
                       Select From Saved Addresses
                     </label>
                     <select
                       value={selectedAddressId}
                       onChange={(e) => handleSelectSavedAddress(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white focus:border-amber-400 focus:outline-hidden"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] focus:border-[#202020] focus:outline-hidden"
                     >
                       {savedAddresses.map((addr) => (
                         <option key={addr.id} value={addr.id}>
@@ -361,14 +361,14 @@ const Checkout = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-gray-300 mb-1.5">
-                      Delivery Area in Noakhali <span className="text-amber-400">*</span>
+                    <label className="block text-xs font-semibold text-[#202020] mb-1.5">
+                      Delivery Area in Noakhali <span className="text-[#6D7D5A]">*</span>
                     </label>
                     <select
                       required
                       value={deliveryAreaName}
                       onChange={(e) => handleAreaChange(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white focus:border-amber-400 focus:outline-hidden"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] focus:border-[#202020] focus:outline-hidden"
                     >
                       {areas.map((a) => (
                         <option key={a.id} value={a.name}>
@@ -379,13 +379,13 @@ const Checkout = () => {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-gray-300 mb-1.5">
+                    <label className="block text-xs font-semibold text-[#202020] mb-1.5">
                       Delivery Time Slot
                     </label>
                     <select
                       value={preferredTimeSlot}
                       onChange={(e) => setPreferredTimeSlot(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white focus:border-amber-400 focus:outline-hidden"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] focus:border-[#202020] focus:outline-hidden"
                     >
                       <option value="ASAP (30-45 mins)">ASAP (30-45 mins)</option>
                       <option value="Lunch: 1:00 PM - 2:00 PM">Lunch: 1:00 PM - 2:00 PM</option>
@@ -397,8 +397,8 @@ const Checkout = () => {
                   </div>
 
                   <div className="sm:col-span-2">
-                    <label className="block text-xs font-semibold text-gray-300 mb-1.5">
-                      Detailed Street Address <span className="text-amber-400">*</span>
+                    <label className="block text-xs font-semibold text-[#202020] mb-1.5">
+                      Detailed Street Address <span className="text-[#6D7D5A]">*</span>
                     </label>
                     <textarea
                       required
@@ -406,12 +406,12 @@ const Checkout = () => {
                       value={deliveryAddress}
                       onChange={(e) => setDeliveryAddress(e.target.value)}
                       placeholder="House/Apartment #, Road/Sector, Landmark (e.g. Near Maijdee Court Park)"
-                      className="w-full px-3.5 py-2 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white placeholder-gray-500 focus:border-amber-400 focus:outline-hidden"
+                      className="w-full px-3.5 py-2 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] placeholder-[#666666] focus:border-[#202020] focus:outline-hidden"
                     />
                   </div>
 
                   <div className="sm:col-span-2">
-                    <label className="block text-xs font-semibold text-gray-300 mb-1.5">
+                    <label className="block text-xs font-semibold text-[#202020] mb-1.5">
                       Delivery Instructions for Rider (Optional)
                     </label>
                     <input
@@ -419,7 +419,7 @@ const Checkout = () => {
                       value={deliveryInstructions}
                       onChange={(e) => setDeliveryInstructions(e.target.value)}
                       placeholder="e.g. Call when near, leave at security gate, 3rd floor"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white placeholder-gray-500 focus:border-amber-400 focus:outline-hidden"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] placeholder-[#666666] focus:border-[#202020] focus:outline-hidden"
                     />
                   </div>
                 </div>
@@ -427,9 +427,9 @@ const Checkout = () => {
             )}
 
             {/* Step 4: Payment Method Selection */}
-            <div className="bg-[#141620] border border-gray-800 rounded-2xl p-6 space-y-4">
-              <h2 className="text-lg font-bold text-white flex items-center gap-2">
-                <Banknote className="w-5 h-5 text-amber-400" /> 4. Payment Method
+            <div className="bg-white border border-black/10 rounded-2xl p-6 space-y-4">
+              <h2 className="text-lg font-bold text-[#000000] flex items-center gap-2">
+                <Banknote className="w-5 h-5 text-[#6D7D5A]" /> 4. Payment Method
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -438,15 +438,15 @@ const Checkout = () => {
                   onClick={() => setPaymentMethod('cod')}
                   className={`p-4 rounded-xl border cursor-pointer transition-all ${
                     paymentMethod === 'cod'
-                      ? 'bg-amber-500/10 border-amber-400 text-white shadow-md'
-                      : 'bg-[#1b1d28] border-gray-700 text-gray-300 hover:border-gray-500'
+                      ? 'bg-[#6D7D5A]/10 border-[#202020] text-[#000000] shadow-md'
+                      : 'bg-[#F4ECE5] border-black/15 text-[#202020] hover:border-gray-500'
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-bold text-sm">Cash on Delivery</span>
-                    <Banknote className="w-5 h-5 text-amber-400" />
+                    <Banknote className="w-5 h-5 text-[#6D7D5A]" />
                   </div>
-                  <p className="text-xs text-gray-400 mt-1">
+                  <p className="text-xs text-[#666666] mt-1">
                     Pay with cash when your food is delivered or during pickup.
                   </p>
                 </div>
@@ -456,15 +456,15 @@ const Checkout = () => {
                   onClick={() => setPaymentMethod('sslcommerz')}
                   className={`p-4 rounded-xl border cursor-pointer transition-all ${
                     paymentMethod === 'sslcommerz'
-                      ? 'bg-amber-500/10 border-amber-400 text-white shadow-md'
-                      : 'bg-[#1b1d28] border-gray-700 text-gray-300 hover:border-gray-500'
+                      ? 'bg-[#6D7D5A]/10 border-[#202020] text-[#000000] shadow-md'
+                      : 'bg-[#F4ECE5] border-black/15 text-[#202020] hover:border-gray-500'
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-bold text-sm">SSLCOMMERZ Gateway</span>
-                    <CreditCard className="w-5 h-5 text-amber-400" />
+                    <CreditCard className="w-5 h-5 text-[#6D7D5A]" />
                   </div>
-                  <p className="text-xs text-gray-400 mt-1">
+                  <p className="text-xs text-[#666666] mt-1">
                     Pay securely via bKash, Nagad, Rocket, Visa, Mastercard, or Internet Banking.
                   </p>
                 </div>
@@ -475,8 +475,8 @@ const Checkout = () => {
 
           {/* Right Column: Order Review Summary */}
           <div className="space-y-6">
-            <div className="bg-[#141620] border border-gray-800 rounded-2xl p-6 space-y-4 sticky top-24">
-              <h3 className="text-white font-bold text-lg border-b border-gray-800 pb-3">
+            <div className="bg-white border border-black/10 rounded-2xl p-6 space-y-4 sticky top-24">
+              <h3 className="text-[#000000] font-bold text-lg border-b border-black/10 pb-3">
                 Items in Order ({cart.reduce((s, i) => s + i.quantity, 0)})
               </h3>
 
@@ -485,38 +485,38 @@ const Checkout = () => {
                 {cart.map((item) => (
                   <div key={item.food_id} className="flex items-center justify-between text-sm">
                     <div className="flex items-center gap-2">
-                      <span className="text-amber-400 font-bold">{item.quantity}x</span>
-                      <span className="text-gray-200 line-clamp-1 max-w-[150px]">{item.name}</span>
+                      <span className="text-[#6D7D5A] font-bold">{item.quantity}x</span>
+                      <span className="text-[#202020] line-clamp-1 max-w-[150px]">{item.name}</span>
                     </div>
-                    <span className="text-white font-semibold">৳{item.price * item.quantity}</span>
+                    <span className="text-[#000000] font-semibold">৳{item.price * item.quantity}</span>
                   </div>
                 ))}
               </div>
 
               {/* Price Breakdown */}
-              <div className="pt-3 border-t border-gray-800 space-y-2 text-sm">
-                <div className="flex justify-between text-gray-400">
+              <div className="pt-3 border-t border-black/10 space-y-2 text-sm">
+                <div className="flex justify-between text-[#666666]">
                   <span>Subtotal</span>
-                  <span className="text-white font-semibold">৳{subtotal}</span>
+                  <span className="text-[#000000] font-semibold">৳{subtotal}</span>
                 </div>
 
                 {discountAmount > 0 && (
-                  <div className="flex justify-between text-emerald-400">
+                  <div className="flex justify-between text-[#4A563C]">
                     <span>Coupon ({coupon?.code})</span>
                     <span>-৳{discountAmount}</span>
                   </div>
                 )}
 
-                <div className="flex justify-between text-gray-400">
+                <div className="flex justify-between text-[#666666]">
                   <span>Delivery Charge</span>
-                  <span className="text-white font-semibold">
-                    {deliveryCharge === 0 ? <strong className="text-emerald-400">FREE</strong> : `৳${deliveryCharge}`}
+                  <span className="text-[#000000] font-semibold">
+                    {deliveryCharge === 0 ? <strong className="text-[#4A563C]">FREE</strong> : `৳${deliveryCharge}`}
                   </span>
                 </div>
 
-                <div className="pt-3 border-t border-gray-800 flex justify-between items-baseline">
-                  <span className="text-base font-bold text-white">Grand Total</span>
-                  <span className="text-2xl font-black text-amber-400">৳{totalAmount}</span>
+                <div className="pt-3 border-t border-black/10 flex justify-between items-baseline">
+                  <span className="text-base font-bold text-[#000000]">Grand Total</span>
+                  <span className="text-2xl font-black text-[#6D7D5A]">৳{totalAmount}</span>
                 </div>
               </div>
 
@@ -536,8 +536,8 @@ const Checkout = () => {
                 )}
               </button>
 
-              <div className="text-[11px] text-gray-500 text-center flex items-center justify-center gap-1.5 pt-2">
-                <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
+              <div className="text-[11px] text-[#666666] text-center flex items-center justify-center gap-1.5 pt-2">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#6D7D5A]" />
                 <span>Safe & Secure SSLCOMMERZ checkout</span>
               </div>
             </div>

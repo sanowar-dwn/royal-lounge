@@ -94,22 +94,22 @@ const OrderTracking = () => {
       
       {/* Header */}
       <div className="text-center space-y-3">
-        <div className="w-14 h-14 bg-amber-500/10 text-amber-400 rounded-2xl flex items-center justify-center mx-auto border border-amber-500/20">
+        <div className="w-14 h-14 bg-[#6D7D5A]/10 text-[#6D7D5A] rounded-2xl flex items-center justify-center mx-auto border border-[#6D7D5A]/30">
           <Compass className="w-7 h-7" />
         </div>
-        <h1 className="font-['Cinzel'] text-3xl sm:text-4xl font-bold text-white">
+        <h1 className="font-['Cinzel'] text-3xl sm:text-4xl font-bold text-[#000000]">
           Live Order Tracking
         </h1>
-        <p className="text-gray-400 text-sm max-w-md mx-auto">
+        <p className="text-[#666666] text-sm max-w-md mx-auto">
           Track the live kitchen and delivery status of your order in real-time.
         </p>
       </div>
 
       {/* Lookup Form */}
-      <div className="bg-[#141620] border border-gray-800 rounded-3xl p-6 sm:p-8 shadow-xl">
+      <div className="bg-white border border-black/10 rounded-3xl p-6 sm:p-8 shadow-xl">
         <form onSubmit={handleTrack} className="grid grid-cols-1 sm:grid-cols-5 gap-4 items-end">
           <div className="sm:col-span-2">
-            <label className="block text-xs font-semibold text-gray-300 mb-1.5">
+            <label className="block text-xs font-semibold text-[#202020] mb-1.5">
               Order ID / Number
             </label>
             <input
@@ -118,12 +118,12 @@ const OrderTracking = () => {
               value={orderNumber}
               onChange={(e) => setOrderNumber(e.target.value)}
               placeholder="e.g. RL-A1B2C3"
-              className="w-full px-4 py-3 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white placeholder-gray-500 uppercase focus:border-amber-400 focus:outline-hidden"
+              className="w-full px-4 py-3 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] placeholder-[#666666] uppercase focus:border-[#202020] focus:outline-hidden"
             />
           </div>
 
           <div className="sm:col-span-2">
-            <label className="block text-xs font-semibold text-gray-300 mb-1.5">
+            <label className="block text-xs font-semibold text-[#202020] mb-1.5">
               Phone Number
             </label>
             <input
@@ -132,7 +132,7 @@ const OrderTracking = () => {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="e.g. 01812345678"
-              className="w-full px-4 py-3 rounded-xl bg-[#1b1d28] border border-gray-700 text-sm text-white placeholder-gray-500 focus:border-amber-400 focus:outline-hidden"
+              className="w-full px-4 py-3 rounded-xl bg-[#F4ECE5] border border-black/15 text-sm text-[#000000] placeholder-[#666666] focus:border-[#202020] focus:outline-hidden"
             />
           </div>
 
@@ -140,7 +140,7 @@ const OrderTracking = () => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3.5 rounded-xl font-bold text-black bg-gradient-to-r from-amber-400 to-yellow-400 hover:brightness-110 shadow-md shadow-amber-500/20 transition-all flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full py-3.5 rounded-xl font-bold text-white bg-[#202020] hover:brightness-110 shadow-md shadow-black/10 transition-all flex items-center justify-center gap-2 cursor-pointer"
             >
               {loading ? (
                 <div className="w-5 h-5 border-2 border-black border-t-transparent rounded-full animate-spin" />
@@ -155,7 +155,7 @@ const OrderTracking = () => {
         </form>
 
         {errorMsg && (
-          <div className="mt-4 p-3.5 rounded-xl bg-red-950/40 border border-red-500/40 text-red-300 text-xs flex items-center gap-2">
+          <div className="mt-4 p-3.5 rounded-xl bg-red-50 border border-red-500/40 text-red-300 text-xs flex items-center gap-2">
             <AlertCircle className="w-4 h-4 shrink-0" />
             <span>{errorMsg}</span>
           </div>
@@ -167,31 +167,31 @@ const OrderTracking = () => {
         <div className="space-y-8 animate-fadeIn">
           
           {/* Order Header Summary */}
-          <div className="bg-[#141620] border border-gray-800 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="bg-white border border-black/10 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-3">
-                <span className="font-mono text-xl font-bold text-amber-400">
+                <span className="font-mono text-xl font-bold text-[#6D7D5A]">
                   #{order.order_number}
                 </span>
                 <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${
                   order.order_status === 'delivered'
-                    ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/40'
+                    ? 'bg-emerald-500/20 text-[#4A563C] border border-emerald-500/40'
                     : order.order_status === 'cancelled'
-                    ? 'bg-red-500/20 text-red-400 border border-red-500/40'
-                    : 'bg-amber-500/20 text-amber-400 border border-amber-500/40'
+                    ? 'bg-red-500/20 text-red-700 border border-red-500/40'
+                    : 'bg-[#6D7D5A]/15 text-[#6D7D5A] border border-[#6D7D5A]/50'
                 }`}>
                   {order.order_status.replace('_', ' ')}
                 </span>
               </div>
-              <p className="text-gray-400 text-xs mt-1">
+              <p className="text-[#666666] text-xs mt-1">
                 Placed on {new Date(order.created_at).toLocaleString()} • {order.delivery_type === 'delivery' ? 'Home Delivery' : 'Pickup'}
               </p>
             </div>
 
             <div className="text-left sm:text-right">
-              <span className="text-xs text-gray-400">Payable Total</span>
-              <p className="text-2xl font-black text-white">৳{order.total_amount}</p>
-              <span className={`text-xs font-semibold uppercase ${order.payment_status === 'paid' ? 'text-emerald-400' : 'text-amber-400'}`}>
+              <span className="text-xs text-[#666666]">Payable Total</span>
+              <p className="text-2xl font-black text-[#000000]">৳{order.total_amount}</p>
+              <span className={`text-xs font-semibold uppercase ${order.payment_status === 'paid' ? 'text-[#4A563C]' : 'text-[#6D7D5A]'}`}>
                 {order.payment_method.toUpperCase()} • {order.payment_status}
               </span>
             </div>
@@ -199,16 +199,16 @@ const OrderTracking = () => {
 
           {/* Visual Step-by-Step Pipeline */}
           {order.order_status === 'cancelled' ? (
-            <div className="bg-red-950/20 border border-red-500/30 rounded-3xl p-8 text-center space-y-2">
-              <XCircle className="w-12 h-12 text-red-400 mx-auto" />
-              <h3 className="text-lg font-bold text-white">This Order Was Cancelled</h3>
-              <p className="text-gray-400 text-sm">
+            <div className="bg-red-950/20 border border-red-200 rounded-3xl p-8 text-center space-y-2">
+              <XCircle className="w-12 h-12 text-red-700 mx-auto" />
+              <h3 className="text-lg font-bold text-[#000000]">This Order Was Cancelled</h3>
+              <p className="text-[#666666] text-sm">
                 If you have questions or need assistance, please call us directly at +880 1812-345678.
               </p>
             </div>
           ) : (
-            <div className="bg-[#141620] border border-gray-800 rounded-3xl p-6 sm:p-10 space-y-8">
-              <h3 className="text-white font-bold text-base sm:text-lg">
+            <div className="bg-white border border-black/10 rounded-3xl p-6 sm:p-10 space-y-8">
+              <h3 className="text-[#000000] font-bold text-base sm:text-lg">
                 Current Kitchen & Delivery Progress
               </h3>
 
@@ -225,8 +225,8 @@ const OrderTracking = () => {
                         status === 'completed'
                           ? 'bg-emerald-500 text-black shadow-lg shadow-emerald-500/20'
                           : status === 'current'
-                          ? 'bg-amber-400 text-black ring-4 ring-amber-400/20 animate-pulse shadow-lg shadow-amber-500/30'
-                          : 'bg-[#1e202d] text-gray-500 border border-gray-700'
+                          ? 'bg-[#202020] text-white ring-4 ring-amber-400/20 animate-pulse shadow-lg shadow-amber-500/30'
+                          : 'bg-[#EDE4DC] text-[#666666] border border-black/15'
                       }`}>
                         <Icon className="w-6 h-6" />
                       </div>
@@ -234,11 +234,11 @@ const OrderTracking = () => {
                       {/* Step Text */}
                       <div className="space-y-1">
                         <h4 className={`text-sm font-bold ${
-                          status === 'completed' || status === 'current' ? 'text-white' : 'text-gray-500'
+                          status === 'completed' || status === 'current' ? 'text-[#000000]' : 'text-[#666666]'
                         }`}>
                           {step.label}
                         </h4>
-                        <p className="text-xs text-gray-400 leading-relaxed hidden sm:block">
+                        <p className="text-xs text-[#666666] leading-relaxed hidden sm:block">
                           {step.desc}
                         </p>
                       </div>
@@ -254,36 +254,36 @@ const OrderTracking = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             
             {/* Delivery Details */}
-            <div className="bg-[#141620] border border-gray-800 rounded-3xl p-6 space-y-4">
-              <h4 className="text-white font-bold text-sm uppercase tracking-wider flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-amber-400" /> Destination & Contact
+            <div className="bg-white border border-black/10 rounded-3xl p-6 space-y-4">
+              <h4 className="text-[#000000] font-bold text-sm uppercase tracking-wider flex items-center gap-2">
+                <MapPin className="w-4 h-4 text-[#6D7D5A]" /> Destination & Contact
               </h4>
-              <div className="space-y-2 text-sm text-gray-300">
-                <p><span className="text-gray-400">Recipient:</span> <strong className="text-white">{order.customer_name}</strong></p>
-                <p><span className="text-gray-400">Phone:</span> {order.customer_phone}</p>
-                <p><span className="text-gray-400">Area:</span> {order.delivery_area}</p>
-                <p><span className="text-gray-400">Address:</span> {order.delivery_address}</p>
+              <div className="space-y-2 text-sm text-[#202020]">
+                <p><span className="text-[#666666]">Recipient:</span> <strong className="text-[#000000]">{order.customer_name}</strong></p>
+                <p><span className="text-[#666666]">Phone:</span> {order.customer_phone}</p>
+                <p><span className="text-[#666666]">Area:</span> {order.delivery_area}</p>
+                <p><span className="text-[#666666]">Address:</span> {order.delivery_address}</p>
                 {order.preferred_time_slot && (
-                  <p><span className="text-gray-400">Time Slot:</span> {order.preferred_time_slot}</p>
+                  <p><span className="text-[#666666]">Time Slot:</span> {order.preferred_time_slot}</p>
                 )}
                 {order.delivery_instructions && (
-                  <p><span className="text-gray-400">Instructions:</span> {order.delivery_instructions}</p>
+                  <p><span className="text-[#666666]">Instructions:</span> {order.delivery_instructions}</p>
                 )}
               </div>
             </div>
 
             {/* Food Items Ordered */}
-            <div className="bg-[#141620] border border-gray-800 rounded-3xl p-6 space-y-4">
-              <h4 className="text-white font-bold text-sm uppercase tracking-wider">
+            <div className="bg-white border border-black/10 rounded-3xl p-6 space-y-4">
+              <h4 className="text-[#000000] font-bold text-sm uppercase tracking-wider">
                 Order Items ({order.items?.length})
               </h4>
               <div className="space-y-2.5 max-h-52 overflow-y-auto pr-1">
                 {order.items?.map((item) => (
                   <div key={item.id} className="flex justify-between text-sm">
-                    <span className="text-gray-300">
-                      <strong className="text-amber-400">{item.quantity}x</strong> {item.food_name}
+                    <span className="text-[#202020]">
+                      <strong className="text-[#6D7D5A]">{item.quantity}x</strong> {item.food_name}
                     </span>
-                    <span className="text-white font-semibold">৳{item.total_price}</span>
+                    <span className="text-[#000000] font-semibold">৳{item.total_price}</span>
                   </div>
                 ))}
               </div>

@@ -14,6 +14,10 @@ import Checkout from './pages/Checkout';
 import OrderSuccess from './pages/OrderSuccess';
 import OrderTracking from './pages/OrderTracking';
 import About from './pages/About';
+import OurStory from './pages/OurStory';
+import AwardsMedia from './pages/AwardsMedia';
+import Catering from './pages/Catering';
+import CollaborationsEvents from './pages/CollaborationsEvents';
 import Contact from './pages/Contact';
 import Login from './pages/Login';
 import Register from './pages/Register';
@@ -36,7 +40,7 @@ const AppContent = () => {
   const isAdminRoute = location.pathname.startsWith('/admin');
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#0b0c10] text-gray-100 selection:bg-amber-400 selection:text-black">
+    <div className="min-h-screen flex flex-col bg-[#F4ECE5] text-[#202020] selection:bg-[#202020] selection:text-white">
       {!isAdminRoute && <Navbar />}
       <div className="flex-1">
         <Routes>
@@ -48,6 +52,10 @@ const AppContent = () => {
           <Route path="/order-success/:orderNumber" element={<OrderSuccess />} />
           <Route path="/order-track" element={<OrderTracking />} />
           <Route path="/about" element={<About />} />
+          <Route path="/our-story" element={<OurStory />} />
+          <Route path="/awards-media" element={<AwardsMedia />} />
+          <Route path="/catering" element={<Catering />} />
+          <Route path="/collaborations-events" element={<CollaborationsEvents />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
