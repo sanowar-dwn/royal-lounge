@@ -49,5 +49,7 @@ class RestaurantInfoSerializer(serializers.ModelSerializer):
             'whatsapp_number',
             'facebook_url',
             'instagram_url',
+            'tiktok_url',
+            'linkedin_url',
             'google_maps_iframe'
         )

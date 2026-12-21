@@ -393,10 +393,10 @@ const Catering = () => {
                     Catering Hotline
                   </p>
                   <a
-                    href="tel:+8801812345678"
+                    href="tel:+8801711654678"
                     className="text-base font-bold text-[#000000] hover:text-[#6D7D5A] transition-colors"
                   >
-                    +880 1812-345678
+                    +880 1711-654678
                   </a>
                 </div>
               </div>

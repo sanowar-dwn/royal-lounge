@@ -39,12 +39,14 @@ class RestaurantInfo(models.Model):
     tagline = models.CharField(max_length=255, default='Premium Dining & Exquisite Cuisine in Noakhali')
     about_story = models.TextField(default='At Royal Lounge, we bring culinary artistry, the finest local ingredients, and world-class hospitality together in the heart of Noakhali. Enjoy royal hospitality, cozy ambiance, and dishes crafted by master chefs.')
     address = models.CharField(max_length=255, default='Hospital Road, Maijdee Court, Noakhali - 3800')
-    phone = models.CharField(max_length=50, default='+880 1812-345678')
-    email = models.EmailField(default='contact@royalloungebd.com')
+    phone = models.CharField(max_length=50, default='+880 1711-654678')
+    email = models.EmailField(default='royalloungethe@gmail.com')
     opening_hours = models.CharField(max_length=100, default='Everyday: 11:00 AM - 11:30 PM')
-    whatsapp_number = models.CharField(max_length=30, default='+8801812345678')
+    whatsapp_number = models.CharField(max_length=30, default='+8801711654678')
     facebook_url = models.URLField(blank=True, default='https://facebook.com')
-    instagram_url = models.URLField(blank=True, default='https://instagram.com')
+    instagram_url = models.URLField(blank=True, default='https://www.instagram.com/theroyallounge.maizdee')
+    tiktok_url = models.URLField(blank=True, default='https://www.tiktok.com/@theroyallounge.maizdee')
+    linkedin_url = models.URLField(blank=True, default='https://www.linkedin.com/in/theroyalloungemaizdee')
     google_maps_iframe = models.TextField(blank=True, default='')
 
     def __str__(self):

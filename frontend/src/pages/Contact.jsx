@@ -63,8 +63,8 @@ const Contact = () => {
               </div>
               <h3 className="text-[#000000] font-bold text-sm">Direct Phone</h3>
               <p className="text-xs text-[#666666]">Call for immediate table booking or inquiry</p>
-              <a href="tel:+8801812345678" className="inline-block text-[#6D7D5A] font-semibold text-sm hover:underline">
-                +880 1812-345678
+              <a href="tel:+8801711654678" className="inline-block text-[#6D7D5A] font-semibold text-sm hover:underline">
+                +880 1711-654678
               </a>
             </div>
 
@@ -76,12 +76,12 @@ const Contact = () => {
               <h3 className="text-[#000000] font-bold text-sm">WhatsApp Chat</h3>
               <p className="text-xs text-[#666666]">Chat with our customer service team</p>
               <a
-                href="https://wa.me/8801812345678"
+                href="https://wa.me/8801711654678"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-block text-[#4A563C] font-semibold text-sm hover:underline"
               >
-                Start WhatsApp Chat
+                +880 1711-654678
               </a>
             </div>
 
@@ -92,8 +92,8 @@ const Contact = () => {
               </div>
               <h3 className="text-[#000000] font-bold text-sm">Email Address</h3>
               <p className="text-xs text-[#666666]">Corporate & event inquiries</p>
-              <a href="mailto:contact@royalloungebd.com" className="inline-block text-[#202020] font-semibold text-sm hover:underline">
-                contact@royalloungebd.com
+              <a href="mailto:royalloungethe@gmail.com" className="inline-block text-[#202020] font-semibold text-sm hover:underline">
+                royalloungethe@gmail.com
               </a>
             </div>
 
@@ -120,6 +120,33 @@ const Contact = () => {
             <p className="text-xs text-[#666666]">
               Centrally situated in Maijdee Court with convenient parking, air-conditioned family cabins, and high-speed Wi-Fi.
             </p>
+            <div className="pt-2 border-t border-black/10 flex flex-wrap items-center gap-4 text-xs font-semibold">
+              <span className="text-[#666666] uppercase tracking-wider">Follow Us:</span>
+              <a
+                href="https://www.instagram.com/theroyallounge.maizdee"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#202020] hover:text-[#6D7D5A] hover:underline"
+              >
+                Instagram
+              </a>
+              <a
+                href="https://www.tiktok.com/@theroyallounge.maizdee"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#202020] hover:text-[#6D7D5A] hover:underline"
+              >
+                TikTok
+              </a>
+              <a
+                href="https://www.linkedin.com/in/theroyalloungemaizdee"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#202020] hover:text-[#6D7D5A] hover:underline"
+              >
+                LinkedIn
+              </a>
+            </div>
           </div>
 
         </div>

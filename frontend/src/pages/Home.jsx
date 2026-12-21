@@ -320,7 +320,7 @@ const Home = () => {
               </p>
               <div className="space-y-2 pt-2 text-sm text-[#666666]">
                 <p><span className="text-[#000000] font-medium">Address:</span> Hospital Road, Maijdee Court, Noakhali - 3800</p>
-                <p><span className="text-[#000000] font-medium">Call for Reservations:</span> +880 1812-345678</p>
+                <p><span className="text-[#000000] font-medium">Call for Reservations:</span> +880 1711-654678</p>
                 <p><span className="text-[#000000] font-medium">Daily Hours:</span> 11:00 AM – 11:30 PM</p>
               </div>
             </div>

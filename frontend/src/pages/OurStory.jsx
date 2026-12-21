@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Flame, Sparkles, HeartHandshake, MapPin } from 'lucide-react';
+import { ArrowRight, Flame, Sparkles, HeartHandshake, MapPin, Target, Eye } from 'lucide-react';
 
 const TIMELINE = [
   {
@@ -259,8 +259,78 @@ const OurStory = () => {
             “Good food fills the table; honest hospitality turns strangers into regulars and evenings into traditions.”
           </blockquote>
           <p className="text-xs sm:text-sm uppercase tracking-[0.25em] text-[#E1E1E1]">
-            The Royal Lounge Promise · Noakhali
+            Food · Prestige · Memories — The Royal Lounge, Noakhali
           </p>
+        </div>
+      </section>
+
+      {/* 4b. Our Mission & Our Vision */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24">
+        <div className="text-center max-w-2xl mx-auto mb-12 space-y-2">
+          <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#6D7D5A]">
+            What Guides Us
+          </span>
+          <h2 className="font-['Cinzel'] text-3xl sm:text-4xl font-bold text-[#000000]">
+            Our Mission &amp; Vision
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className="bg-white border border-black/10 rounded-3xl p-8 sm:p-10 space-y-5 shadow-xs">
+            <div className="flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-2xl bg-[#6D7D5A]/15 text-[#4A563C] flex items-center justify-center shrink-0">
+                <Target className="w-5 h-5" />
+              </div>
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#6D7D5A]">
+                  Our Mission
+                </span>
+                <h3 className="font-['Cinzel'] text-xl sm:text-2xl font-bold text-[#000000]">
+                  Making Every Dining Experience Meaningful.
+                </h3>
+              </div>
+            </div>
+
+            <div className="space-y-3 text-sm sm:text-base text-[#202020] leading-relaxed">
+              <p>
+                Our mission is to bring people together through quality food, genuine hospitality and a welcoming environment where everyone feels valued.
+              </p>
+              <p className="text-[#666666]">
+                We are committed to offering a diverse culinary experience, maintaining food quality and hygiene, delivering attentive service, and making memorable dining accessible to our community.
+              </p>
+              <p className="text-[#666666]">
+                Through passion, consistency and care, we aim to make every guest feel respected, comfortable and happy to return.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-[#EDE4DC] border border-black/10 rounded-3xl p-8 sm:p-10 space-y-5 shadow-xs">
+            <div className="flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-2xl bg-[#AD6D4C]/15 text-[#AD6D4C] flex items-center justify-center shrink-0">
+                <Eye className="w-5 h-5" />
+              </div>
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#AD6D4C]">
+                  Our Vision
+                </span>
+                <h3 className="font-['Cinzel'] text-xl sm:text-2xl font-bold text-[#000000]">
+                  Becoming a Place Our Community Is Proud Of.
+                </h3>
+              </div>
+            </div>
+
+            <div className="space-y-3 text-sm sm:text-base text-[#202020] leading-relaxed">
+              <p>
+                Our vision is to become one of Noakhali’s most loved dining destinations—a place where families celebrate, friends connect, and people create memories together.
+              </p>
+              <p className="text-[#666666]">
+                We aspire to raise the standard of local dining through quality, innovation and sincere hospitality while contributing positively to our community and creating opportunities for local talent.
+              </p>
+              <p className="text-[#666666]">
+                We want The Royal Lounge to be more than a restaurant; we want it to become a meaningful part of the community we serve.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

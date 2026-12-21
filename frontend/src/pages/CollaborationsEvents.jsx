@@ -399,8 +399,8 @@ const CollaborationsEvents = () => {
             <div className="pt-2 text-sm text-[#202020] space-y-2">
               <p>
                 <span className="text-[#666666]">Email:</span>{' '}
-                <a href="mailto:events@royalloungebd.com" className="font-semibold hover:text-[#6D7D5A]">
-                  events@royalloungebd.com
+                <a href="mailto:royalloungethe@gmail.com" className="font-semibold hover:text-[#6D7D5A]">
+                  royalloungethe@gmail.com
                 </a>
               </p>
               <p>

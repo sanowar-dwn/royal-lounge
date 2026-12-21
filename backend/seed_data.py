@@ -448,12 +448,14 @@ def seed():
         'and authentic tandoori kebabs, each dish is handcrafted by master chefs using premium cuts, pure ghee, and fresh local produce.'
     )
     info.address = 'Hospital Road, Maijdee Court, Noakhali - 3800'
-    info.phone = '+880 1812-345678'
-    info.email = 'info@royalloungebd.com'
+    info.phone = '+880 1711-654678'
+    info.email = 'royalloungethe@gmail.com'
     info.opening_hours = 'Saturday – Friday: 11:00 AM – 11:30 PM'
-    info.whatsapp_number = '+8801812345678'
+    info.whatsapp_number = '+8801711654678'
     info.facebook_url = 'https://facebook.com/royalloungenoakhali'
-    info.instagram_url = 'https://instagram.com/royalloungenoakhali'
+    info.instagram_url = 'https://www.instagram.com/theroyallounge.maizdee'
+    info.tiktok_url = 'https://www.tiktok.com/@theroyallounge.maizdee'
+    info.linkedin_url = 'https://www.linkedin.com/in/theroyalloungemaizdee'
     info.google_maps_iframe = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117366.19176378401!2d91.0305886!3d22.8711142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3754a5a54db5204b%3A0xe543b3d1796dcf9f!2sMaijdee%20Court%2C%20Noakhali!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd'
     info.save()
     print("✅ Seeded Restaurant Info")
