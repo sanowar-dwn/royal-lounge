@@ -170,11 +170,19 @@ const Footer = () => {
             <div className="space-y-3 text-sm text-[#E1E1E1]">
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-[#AD6D4C] shrink-0 mt-1" />
-                <span>Hospital Road, Maijdee Court, Noakhali - 3800, Bangladesh</span>
+                <div className="space-y-1">
+                  <p className="text-white font-medium">The Royal Lounge · দ্যা রয়েল লাউঞ্জ</p>
+                  <p>Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More, Maizdee Court, Noakhali.</p>
+                  <p className="text-xs text-[#AAAAAA]">পাবলিক লাইব্রেরী ভবন (৫ম তলা ও রুপটপ), টাউন হল মোড়, মাইজদী কোট, নোয়াখালী।</p>
+                </div>
               </div>
-              <div className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#AD6D4C] shrink-0" />
-                <a href="tel:+8801711654678" className="hover:text-white">+880 1711-654678</a>
+              <div className="flex items-start gap-3">
+                <Phone className="w-4 h-4 text-[#AD6D4C] shrink-0 mt-1" />
+                <div className="flex flex-col space-y-1">
+                  <a href="tel:+8801711654678" className="hover:text-white">+880 1711-654678</a>
+                  <a href="tel:+8801829977113" className="hover:text-white">+880 1829-977113</a>
+                  <a href="tel:09655665566" className="hover:text-white">09655-665566</a>
+                </div>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-[#AD6D4C] shrink-0" />

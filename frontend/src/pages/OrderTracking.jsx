@@ -203,7 +203,7 @@ const OrderTracking = () => {
               <XCircle className="w-12 h-12 text-red-700 mx-auto" />
               <h3 className="text-lg font-bold text-[#000000]">This Order Was Cancelled</h3>
               <p className="text-[#666666] text-sm">
-                If you have questions or need assistance, please call us directly at +880 1711-654678.
+                If you have questions or need assistance, please call us directly at +880 1711-654678, +880 1829-977113, or 09655-665566.
               </p>
             </div>
           ) : (

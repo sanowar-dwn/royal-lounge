@@ -471,11 +471,11 @@ export const INITIAL_GALLERY = [
 
 export const INITIAL_RESTAURANT_INFO = {
   id: 1,
-  name: 'Royal Lounge Restaurant',
-  tagline: 'Where Culinary Artistry Meets Royal Hospitality',
+  name: 'The Royal Lounge · দ্যা রয়েল লাউঞ্জ',
+  tagline: 'Food. Prestige. Memories.',
   about_story: 'Founded with a passion for world-class gastronomy and warm hospitality, Royal Lounge is Noakhali’s premier destination for fine dining and celebration. From slow-cooked aromatic Dum Kacchi Biryani to smoking sizzlers, crispy gourmet burgers, and authentic tandoori kebabs, each dish is handcrafted by master chefs using premium cuts, pure ghee, and fresh local produce.',
-  address: 'Hospital Road, Maijdee Court, Noakhali - 3800',
-  phone: '+880 1711-654678',
+  address: 'Public Library Bhavan (4th Floor & Rooftop), Town Hall More, Maizdee Court, Noakhali',
+  phone: '+880 1711-654678, +880 1829-977113, 09655-665566',
   email: 'royalloungethe@gmail.com',
   opening_hours: 'Saturday – Friday: 11:00 AM – 11:30 PM',
   whatsapp_number: '+8801711654678',

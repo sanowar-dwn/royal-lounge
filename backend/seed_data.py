@@ -447,8 +447,8 @@ def seed():
         'for fine dining and celebration. From slow-cooked aromatic Dum Kacchi Biryani to smoking sizzlers, crispy gourmet burgers, '
         'and authentic tandoori kebabs, each dish is handcrafted by master chefs using premium cuts, pure ghee, and fresh local produce.'
     )
-    info.address = 'Hospital Road, Maijdee Court, Noakhali - 3800'
-    info.phone = '+880 1711-654678'
+    info.address = 'Public Library Bhavan (4th Floor & Rooftop), Town Hall More, Maizdee Court, Noakhali'
+    info.phone = '+880 1711-654678, +880 1829-977113, 09655-665566'
     info.email = 'royalloungethe@gmail.com'
     info.opening_hours = 'Saturday – Friday: 11:00 AM – 11:30 PM'
     info.whatsapp_number = '+8801711654678'

@@ -63,9 +63,17 @@ const Contact = () => {
               </div>
               <h3 className="text-[#000000] font-bold text-sm">Direct Phone</h3>
               <p className="text-xs text-[#666666]">Call for immediate table booking or inquiry</p>
-              <a href="tel:+8801711654678" className="inline-block text-[#6D7D5A] font-semibold text-sm hover:underline">
-                +880 1711-654678
-              </a>
+              <div className="flex flex-col space-y-1">
+                <a href="tel:+8801711654678" className="inline-block text-[#6D7D5A] font-semibold text-sm hover:underline">
+                  +880 1711-654678
+                </a>
+                <a href="tel:+8801829977113" className="inline-block text-[#6D7D5A] font-semibold text-sm hover:underline">
+                  +880 1829-977113
+                </a>
+                <a href="tel:09655665566" className="inline-block text-[#6D7D5A] font-semibold text-sm hover:underline">
+                  09655-665566
+                </a>
+              </div>
             </div>
 
             {/* WhatsApp Card */}
@@ -112,13 +120,16 @@ const Contact = () => {
           {/* Address Box */}
           <div className="bg-white border border-black/10 rounded-2xl p-6 space-y-3">
             <h3 className="text-[#000000] font-bold text-base flex items-center gap-2">
-              <MapPin className="w-5 h-5 text-[#6D7D5A]" /> Restaurant Location
+              <MapPin className="w-5 h-5 text-[#6D7D5A]" /> The Royal Lounge · দ্যা রয়েল লাউঞ্জ
             </h3>
             <p className="text-[#202020] text-sm leading-relaxed">
-              Hospital Road, Maijdee Court, Noakhali - 3800, Bangladesh.
+              Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More, Maizdee Court, Noakhali.
+            </p>
+            <p className="text-[#202020] text-sm leading-relaxed">
+              পাবলিক লাইব্রেরী ভবন (৫ম তলা ও রুপটপ), টাউন হল মোড়, মাইজদী কোট, নোয়াখালী।
             </p>
             <p className="text-xs text-[#666666]">
-              Centrally situated in Maijdee Court with convenient parking, air-conditioned family cabins, and high-speed Wi-Fi.
+              Centrally situated at Town Hall More in Maizdee Court with rooftop dining, air-conditioned family cabins, and high-speed Wi-Fi.
             </p>
             <div className="pt-2 border-t border-black/10 flex flex-wrap items-center gap-4 text-xs font-semibold">
               <span className="text-[#666666] uppercase tracking-wider">Follow Us:</span>

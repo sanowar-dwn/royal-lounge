@@ -58,7 +58,7 @@ const EVENTS = [
     category: 'Pop-Ups',
     title: 'Chef’s Charcoal Grill Pop-Up',
     time: '6:30 PM – 11:00 PM',
-    location: 'Outdoor Patio · Hospital Road',
+    location: 'Rooftop Terrace · Town Hall More',
     status: 'Coming Soon',
     description:
       'Open-flame skewers, smoky steak strips, and limited-edition spice glazes crafted live in collaboration with guest grill masters.',
@@ -404,7 +404,7 @@ const CollaborationsEvents = () => {
                 </a>
               </p>
               <p>
-                <span className="text-[#666666]">Venue:</span> Hospital Road, Maijdee Court, Noakhali
+                <span className="text-[#666666]">Venue:</span> Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More, Maizdee Court, Noakhali
               </p>
             </div>
           </div>

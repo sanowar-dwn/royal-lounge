@@ -313,14 +313,15 @@ const Home = () => {
                 <MapPin className="w-3.5 h-3.5" /> Visit Us in Person
               </span>
               <h3 className="font-['Cinzel'] text-2xl sm:text-3xl font-bold text-[#000000]">
-                Find Royal Lounge in Maijdee Court
+                Find The Royal Lounge in Maizdee Court
               </h3>
               <p className="text-[#202020] text-sm leading-relaxed">
-                Conveniently located on Hospital Road in the center of Maijdee Court, Noakhali. Ample parking, VIP seating, and cozy family cabins available.
+                Conveniently located at Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More in Maizdee Court, Noakhali. Rooftop ambiance, VIP seating, and cozy family cabins available.
               </p>
               <div className="space-y-2 pt-2 text-sm text-[#666666]">
-                <p><span className="text-[#000000] font-medium">Address:</span> Hospital Road, Maijdee Court, Noakhali - 3800</p>
-                <p><span className="text-[#000000] font-medium">Call for Reservations:</span> +880 1711-654678</p>
+                <p><span className="text-[#000000] font-medium">Address:</span> Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More, Maizdee Court, Noakhali</p>
+                <p className="text-xs">পাবলিক লাইব্রেরী ভবন (৫ম তলা ও রুপটপ), টাউন হল মোড়, মাইজদী কোট, নোয়াখালী</p>
+                <p><span className="text-[#000000] font-medium">Call for Reservations:</span> +880 1711-654678 · +880 1829-977113 · 09655-665566</p>
                 <p><span className="text-[#000000] font-medium">Daily Hours:</span> 11:00 AM – 11:30 PM</p>
               </div>
             </div>

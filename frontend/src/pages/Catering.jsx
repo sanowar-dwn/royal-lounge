@@ -392,12 +392,26 @@ const Catering = () => {
                   <p className="text-xs font-bold uppercase tracking-wider text-[#666666]">
                     Catering Hotline
                   </p>
-                  <a
-                    href="tel:+8801711654678"
-                    className="text-base font-bold text-[#000000] hover:text-[#6D7D5A] transition-colors"
-                  >
-                    +880 1711-654678
-                  </a>
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                    <a
+                      href="tel:+8801711654678"
+                      className="text-base font-bold text-[#000000] hover:text-[#6D7D5A] transition-colors"
+                    >
+                      +880 1711-654678
+                    </a>
+                    <a
+                      href="tel:+8801829977113"
+                      className="text-base font-bold text-[#000000] hover:text-[#6D7D5A] transition-colors"
+                    >
+                      +880 1829-977113
+                    </a>
+                    <a
+                      href="tel:09655665566"
+                      className="text-base font-bold text-[#000000] hover:text-[#6D7D5A] transition-colors"
+                    >
+                      09655-665566
+                    </a>
+                  </div>
                 </div>
               </div>
 

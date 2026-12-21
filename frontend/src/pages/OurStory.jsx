@@ -6,7 +6,7 @@ const TIMELINE = [
   {
     year: '2019',
     title: 'The First Flame',
-    text: 'Opened our doors on Hospital Road in Maijdee Court with a single sealed-pot Dum Kacchi kitchen and a dream to elevate dining in Noakhali.',
+    text: 'Opened our doors at Town Hall More in Maizdee Court with a single sealed-pot Dum Kacchi kitchen and a dream to elevate dining in Noakhali.',
   },
   {
     year: '2021',
@@ -407,7 +407,7 @@ const OurStory = () => {
         <div className="bg-white border border-black/10 rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8 shadow-xs">
           <div className="space-y-3 max-w-2xl">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-[#6D7D5A]">
-              <MapPin className="w-3.5 h-3.5" /> Hospital Road, Maijdee Court
+              <MapPin className="w-3.5 h-3.5" /> Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More, Maizdee Court
             </span>
             <h2 className="font-['Cinzel'] text-2xl sm:text-4xl font-bold text-[#000000]">
               Come Write the Next Chapter With Us

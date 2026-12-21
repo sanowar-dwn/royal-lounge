@@ -260,7 +260,7 @@ const Checkout = () => {
                     <span className="text-[#4A563C] text-xs font-bold">৳0 FEE</span>
                   </div>
                   <p className="text-xs text-[#666666] mt-1">
-                    Pick up from Hospital Road, Maijdee Court.
+                    Pick up from Public Library Bhavan (4th Floor &amp; Rooftop), Town Hall More, Maizdee Court.
                   </p>
                 </div>
               </div>
